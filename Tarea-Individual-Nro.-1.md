@@ -31,6 +31,6 @@ Herencia: cuando un objeto hijo asume todas las caracteristicas del objeto padre
 Asosiaciones: generalmente asosiaciones entre dos clases.
 
 Bibliografia:
-Booch, G., Rumbaugh, J., Jacobson, I., Martínez, J. S., & Molina, J. J. G. (1999). El lenguaje unificado de modelado (Vol. 1). Addison-Wesley.
-Diagrama de clase. (2017). Lucidchart. Retrieved 11 October 2017, from https://www.lucidchart.com/pages/es/diagrama-de-clase
-Tutorial de UML - Modelo de Clases. (2017). Users.dcc.uchile.cl. Retrieved 11 October 2017, from https://users.dcc.uchile.cl/~psalinas/uml/modelo.html
+### Booch, G., Rumbaugh, J., Jacobson, I., Martínez, J. S., & Molina, J. J. G. (1999). El lenguaje unificado de modelado (Vol. 1). Addison-Wesley.
+### Diagrama de clase. (2017). Lucidchart. Retrieved 11 October 2017, from https://www.lucidchart.com/pages/es/diagrama-de-clase
+### Tutorial de UML - Modelo de Clases. (2017). Users.dcc.uchile.cl. Retrieved 11 October 2017, from https://users.dcc.uchile.cl/~psalinas/uml/modelo.html
